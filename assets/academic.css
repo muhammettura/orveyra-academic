@@ -1,0 +1,53 @@
+/* Учебная версия. Фотография лежит под фирменными иллюстрациями. */
+.hero{background:var(--paper) url("art/forest.jpg") center 66%/cover no-repeat}
+.hero>img{opacity:.63}
+[data-tone=dark] .hero>img{opacity:.78}
+.hero:after{background:linear-gradient(90deg,#f6f4eee8,rgba(246,244,238,.64) 36%,transparent 73%)}
+[data-tone=dark] .hero:after{background:linear-gradient(90deg,#121b1ae8,#121b1a99 42%,#121b1a24)}
+html:not([data-page=index]) main{background:linear-gradient(160deg,color-mix(in srgb,var(--wash,var(--accent)) 9%,var(--bg)),var(--bg) 26rem)}
+[data-page=gallery]{--wash:var(--clay)}
+[data-page=docs]{--wash:var(--moss)}
+[data-page=features]{--wash:var(--accent)}
+[data-page=updates]{--wash:var(--muted)}
+[data-page=download]{--wash:var(--graphite)}
+[data-page=about]{--wash:var(--clay)}
+[data-page=privacy]{--wash:var(--line)}
+[data-page=contact]{--wash:var(--moss)}
+[data-page=apply]{--wash:var(--accent)}
+.lead h1{font:500 clamp(38px,5vw,84px)/1.1 Roboto,Arial,sans-serif;letter-spacing:-.043em;color:var(--accent);overflow-wrap:anywhere}
+.wideNav{font:500 16px/1.35 Roboto,Arial,sans-serif}
+.drop>div{max-height:min(65vh,560px);overflow-y:auto}
+.academic{padding-bottom:clamp(54px,7vw,118px)}
+.academic h2{font-size:clamp(28px,3vw,48px)}
+.academic p,.academic ol{margin:18px 0 24px;max-width:48em}
+.academic ol{padding-left:22px}
+.academic li{padding-bottom:6px}
+.office{display:grid;grid-template-columns:1fr 1fr;gap:6vw;border-top:1px solid var(--line);padding:40px 0}
+#channels{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px}
+.academic iframe{width:100%;height:clamp(360px,55vh,620px);border:0;border-radius:22px;background:var(--tint)}
+#embed iframe{height:80vh;background:white}
+.academic table{width:100%;border-collapse:collapse;font-size:clamp(14px,1.35vw,19px);margin-top:24px}
+.academic th,.academic td{font-weight:400;padding:17px 6px;text-align:left;border-bottom:1px solid var(--line)}
+.academic thead th{color:var(--muted)}
+.academic td a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:780px){.office{grid-template-columns:1fr;gap:30px}.hero:after{background:linear-gradient(180deg,#f6f4eee6,#f6f4ee9c 54%,transparent)}[data-tone=dark] .hero:after{background:linear-gradient(180deg,#121b1ae6,#121b1ab3 54%,transparent)}.academic table{table-layout:fixed}.academic th,.academic td{overflow-wrap:anywhere;padding-inline:2px}}
+
+.sources{list-style-type:decimal-leading-zero;max-width:860px;padding:0 0 64px 32px;margin:0}
+.sources li{padding:16px 0 16px 12px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.sources li::marker{font-size:14px;color:var(--muted)}
+.sources a{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+.sources a:hover{color:var(--clay)}
+
+.tg-brand{display:inline-flex;align-items:center;gap:9px;min-height:44px;width:fit-content;max-width:100%;font-weight:500;line-height:1.35}
+.tg-brand img{display:block;width:22px;height:22px;flex-shrink:0}
+.tg-brand:hover{text-decoration:underline;text-underline-offset:4px}
+.tg-brand span[aria-hidden]{line-height:1;font-size:15px;flex:none;width:auto;color:inherit}
+
+.end .tg-brand{color:var(--ink)}
+#channels{gap:9px 18px;align-items:center;margin-top:12px}
+#channels .tg-brand,.office .tg-brand{font-size:16px}
+#channels .btn,.office .tg-brand.btn{margin:0}
+.office>div{min-width:0}
+.office .tg-help{font-size:15px;color:var(--muted);max-width:42ch;margin:12px 0}
+#channels .tg-brand span,.office .tg-brand.btn span{font-size:15px;width:auto}
+@media(max-width:500px){#channels .btn,.office .tg-brand.btn{font-size:15px;padding-inline:14px;gap:8px}}
