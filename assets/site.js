@@ -121,6 +121,11 @@ if(location.protocol==='file:' && decodeURI(location.pathname).includes('/01 —
   if(other) other.href=(document.documentElement.lang==='en'?'../../../':'../../')+'02 — ORVEYRA Academy/web-academy/'+(document.documentElement.lang==='en'?'en/':'')+'index.html';
 }
 
-if(location.protocol==='file:' && document.querySelector('[data-guide]')) {
+// Совместимость с предыдущим предпросмотром двух учебных сайтов.
+if(location.protocol==='http:' && location.port==='8764' && (location.hostname==='localhost'||location.hostname.startsWith('127.'))) {
+ const link=document.querySelector('a.other');
+ if(link)link.href=link.href.replace('/orveyra-academy/','/web-academy/');
+}
+if(document.querySelector('[data-guide]')) {
  document.querySelector('[data-guide]').href=document.querySelector('a.other').href.split('#')[0]+'#guide';
 }
